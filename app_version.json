@@ -1,6 +1,6 @@
 {
-  "version": "3.0",
-  "buildNumber": 19,
-  "releasedAt": "2026-11-28",
-  "notes": "Prime v3.0: Native Android audio cues + Breathwork audio/haptics, full HIIT/Power Breath/Hydration/Sleep/BodyFat scientific explanations, Household Gear 1 vs 2 weight tool selector & catalog filtering, Recovery Guard fix, Screen WakeLock on all timers, WorkoutPlayer Back confirmation, and dedicated public APK releases channel."
+  "version": "3.1",
+  "buildNumber": 20,
+  "releasedAt": "2026-12-04",
+  "notes": "Prime v3.1: Deduplicated API/OAuth setup into Settings, Target Specific Muscle Group curated workout mode (Chest, Back, Shoulders, Arms, Glutes, Legs, Core), global Harder Mode (slow-pause tempo, +1 set, -15s rest + VO2 Max & Balance scaling), per-exercise Harder step-up button, and automatic rung promotion when mastering top reps."
 }
