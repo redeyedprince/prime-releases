@@ -1,6 +1,6 @@
 {
-  "version": "3.2",
-  "buildNumber": 21,
+  "version": "3.3",
+  "buildNumber": 22,
   "releasedAt": "2026-12-04",
-  "notes": "Prime v3.2: Complete visual equipment audit removing hidden dip-bar/bench/machine leaks from Floor-Only & Home modes, tap-to-open Exercise Detail modal with smooth ping-pong crossfade & manual frame stepper (Start/Mid/Peak) + plain-English 3-step How-To guides, and updated Onboarding & Interactive Tour."
+  "notes": "Prime v3.3: Added 13 verified 0-Equipment (Shoulders & Arms) and 1-Weight (Chest, Back, Shoulders, Biceps, Triceps, Legs — no bench required) exercises with custom 3-frame anatomical SVGs and 3-step How-To guides, guaranteeing rich variety for both Floor-Only and single-weight users."
 }
