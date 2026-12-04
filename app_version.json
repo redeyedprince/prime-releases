@@ -1,6 +1,6 @@
 {
-  "version": "3.1",
-  "buildNumber": 20,
+  "version": "3.2",
+  "buildNumber": 21,
   "releasedAt": "2026-12-04",
-  "notes": "Prime v3.1: Deduplicated API/OAuth setup into Settings, Target Specific Muscle Group curated workout mode (Chest, Back, Shoulders, Arms, Glutes, Legs, Core), global Harder Mode (slow-pause tempo, +1 set, -15s rest + VO2 Max & Balance scaling), per-exercise Harder step-up button, and automatic rung promotion when mastering top reps."
+  "notes": "Prime v3.2: Complete visual equipment audit removing hidden dip-bar/bench/machine leaks from Floor-Only & Home modes, tap-to-open Exercise Detail modal with smooth ping-pong crossfade & manual frame stepper (Start/Mid/Peak) + plain-English 3-step How-To guides, and updated Onboarding & Interactive Tour."
 }
