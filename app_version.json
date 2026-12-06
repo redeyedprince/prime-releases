@@ -1,6 +1,6 @@
 {
-  "version": "3.3",
-  "buildNumber": 22,
-  "releasedAt": "2026-12-04",
-  "notes": "Prime v3.3: Added 13 verified 0-Equipment (Shoulders & Arms) and 1-Weight (Chest, Back, Shoulders, Biceps, Triceps, Legs — no bench required) exercises with custom 3-frame anatomical SVGs and 3-step How-To guides, guaranteeing rich variety for both Floor-Only and single-weight users."
+  "version": "3.4",
+  "buildNumber": 23,
+  "releasedAt": "2026-12-06",
+  "notes": "Prime v3.4: Unified all 29 custom exercise illustrations into the exact white-on-black anatomical PNG style (all 331 exercises now match 100% with 1-2-3-2-1 animation), added Easier / Standard / Harder intensity selector (scaling reps, sets, tempo & rest without swapping moves), and added estimated workout & per-exercise completion timers including inter-exercise rest."
 }
